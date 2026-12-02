@@ -1,0 +1,66 @@
+{
+  "benchmark": "Adyen / HuggingFace DABstep",
+  "dataset_repo": "https://huggingface.co/datasets/adyen/DABstep",
+  "leaderboard_space": "https://huggingface.co/spaces/adyen/DABstep",
+  "dataset_file": "data/tasks/all.jsonl",
+  "dataset_sha256": "d776385abe09ff89ed3263bd47c90fa0f060680c0d2ef04a83485fa4b6f2512c",
+  "total_tasks": 450,
+  "easy_tasks": 72,
+  "hard_tasks": 378,
+  "system": "OriginOne Lumen",
+  "agent_name": "Lumen",
+  "organisation": "OriginOneAI | user OriginOne",
+  "submission_id": "OriginOneAI-Lumen",
+  "backbone_model": "GLM-5.4 (single model)",
+  "submission_date_utc": "2026-12-02",
+  "official_evaluator": "adyen/DABstep Space (dabstep_benchmark/evaluation/scorer.py)",
+  "leaderboard_status": "Published on official Unvalidated Leaderboard (v1 Validated Leaderboard closed by maintainers ahead of DABStep-v2)",
+  "official_hub_provenance": {
+    "submission_jsonl_url": "https://huggingface.co/datasets/adyen/DABstep/raw/main/data/submissions/v1__OriginOneAI-Lumen__02-12-2026.jsonl",
+    "task_scores_jsonl_url": "https://huggingface.co/datasets/adyen/DABstep/raw/main/data/task_scores/v1__OriginOneAI-Lumen__02-12-2026.jsonl",
+    "submitted_answers_sha256": "d182c3b3d6a9cda5a301374bd0006c9c006ff7dec834f699a5d4ae140e0b3c19",
+    "official_task_scores_sha256": "607bce757c0627c2bae46ab25b1670f8219cfcf0582a444ca8bfd832f57ba561"
+  },
+  "official_hub_results": {
+    "easy_correct": 62,
+    "easy_total": 72,
+    "easy_accuracy_pct": 86.11,
+    "hard_correct": 298,
+    "hard_total": 378,
+    "hard_accuracy_pct": 78.84,
+    "overall_correct": 360,
+    "overall_total": 450,
+    "overall_accuracy_pct": 80.0
+  },
+  "hard_breakdown_summary": {
+    "unambiguous_core_official_hub": {
+      "families_count": 17,
+      "correct": 279,
+      "total": 283,
+      "accuracy_pct": 98.59,
+      "perfect_100pct_families": 15
+    },
+    "semantic_ambiguity_families_official_hub": {
+      "families_count": 5,
+      "correct": 19,
+      "total": 95,
+      "accuracy_pct": 20.0
+    },
+    "local_mathematical_verification_hard_378": {
+      "correct": 371,
+      "total": 378,
+      "accuracy_pct": 98.15,
+      "families_01_13_correct": 350,
+      "families_01_13_total": 353,
+      "families_01_13_accuracy_pct": 99.15
+    }
+  },
+  "validated_leaderboard_reference": {
+    "rank_1_system": "NVIDIA KGMON (Validated #1, v1 closed)",
+    "rank_1_easy_pct": 87.5,
+    "rank_1_hard_pct": 89.95
+  },
+  "artifact_sha256": {
+    "family_breakdown.json": "d2be1c43da3d85cd5f77e0731968de74c530da2211be1eaac629522917aacabf"
+  }
+}

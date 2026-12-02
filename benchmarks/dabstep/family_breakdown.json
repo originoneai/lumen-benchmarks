@@ -1,0 +1,48 @@
+{
+  "benchmark": "Adyen / HuggingFace DABstep",
+  "submission_id": "OriginOneAI-Lumen",
+  "submission_date_utc": "2026-12-02",
+  "backbone_model": "GLM-5.4 (single model)",
+  "easy_summary": {
+    "official_hub_correct": 62,
+    "total": 72,
+    "official_hub_accuracy_pct": 86.11
+  },
+  "hard_families": [
+    {"id": "01_grouped_avg", "group": "unambiguous_core", "description": "Grouped average transaction value (time range + scheme + merchant)", "total": 20, "official_hub_correct": 20, "official_hub_pct": 100.0, "local_math_correct": 20, "local_math_pct": 100.0},
+    {"id": "02_avg_credit_fee", "group": "unambiguous_core", "description": "Average credit transaction fee by card scheme & amount", "total": 20, "official_hub_correct": 20, "official_hub_pct": 100.0, "local_math_correct": 20, "local_math_pct": 100.0},
+    {"id": "03_avg_at_mcc_fee", "group": "unambiguous_core", "description": "Average fee by account type + MCC description + card scheme", "total": 20, "official_hub_correct": 20, "official_hub_pct": 100.0, "local_math_correct": 20, "local_math_pct": 100.0},
+    {"id": "04_avg_at_fee", "group": "unambiguous_core", "description": "Average fee by account type + card scheme & amount", "total": 20, "official_hub_correct": 20, "official_hub_pct": 100.0, "local_math_correct": 20, "local_math_pct": 100.0},
+    {"id": "05_fee_ids_at_aci", "group": "unambiguous_core", "description": "Applicable fee IDs for (account_type, ACI)", "total": 20, "official_hub_correct": 20, "official_hub_pct": 100.0, "local_math_correct": 20, "local_math_pct": 100.0},
+    {"id": "06_avg_scenario_cs", "group": "unambiguous_core", "description": "Cheapest / most expensive card scheme in average scenario", "total": 16, "official_hub_correct": 16, "official_hub_pct": 100.0, "local_math_correct": 16, "local_math_pct": 100.0},
+    {"id": "07a_fee_ids_day", "group": "unambiguous_core", "description": "Applicable fee IDs for merchant on a single day", "total": 20, "official_hub_correct": 20, "official_hub_pct": 100.0, "local_math_correct": 20, "local_math_pct": 100.0},
+    {"id": "07b_fee_ids_month", "group": "unambiguous_core", "description": "Applicable fee IDs for merchant in a calendar month", "total": 20, "official_hub_correct": 20, "official_hub_pct": 100.0, "local_math_correct": 20, "local_math_pct": 100.0},
+    {"id": "07c_fee_ids_year", "group": "unambiguous_core", "description": "Applicable fee IDs for merchant over full year 2023", "total": 5, "official_hub_correct": 5, "official_hub_pct": 100.0, "local_math_correct": 5, "local_math_pct": 100.0},
+    {"id": "08a_tot_fee_day", "group": "unambiguous_core", "description": "Total fees paid by merchant on a single day", "total": 20, "official_hub_correct": 20, "official_hub_pct": 100.0, "local_math_correct": 20, "local_math_pct": 100.0},
+    {"id": "08b_tot_fee_month", "group": "unambiguous_core", "description": "Total fees paid by merchant in a calendar month", "total": 20, "official_hub_correct": 20, "official_hub_pct": 100.0, "local_math_correct": 20, "local_math_pct": 100.0},
+    {"id": "08c_tot_fee_year", "group": "unambiguous_core", "description": "Total fees paid by merchant over full year 2023", "total": 5, "official_hub_correct": 5, "official_hub_pct": 100.0, "local_math_correct": 5, "local_math_pct": 100.0},
+    {"id": "09a_delta_rate_month", "group": "semantic_ambiguity", "description": "Monthly fee delta under relative rate change on a fee ID", "total": 20, "official_hub_correct": 3, "official_hub_pct": 15.0, "local_math_correct": 19, "local_math_pct": 95.0},
+    {"id": "09b_delta_rate_year", "group": "semantic_ambiguity", "description": "Full-year fee delta under relative rate change on a fee ID", "total": 20, "official_hub_correct": 14, "official_hub_pct": 70.0, "local_math_correct": 20, "local_math_pct": 100.0},
+    {"id": "10a_merch_affected", "group": "unambiguous_core", "description": "Merchants affected by a given fee ID in 2023", "total": 7, "official_hub_correct": 7, "official_hub_pct": 100.0, "local_math_correct": 7, "local_math_pct": 100.0},
+    {"id": "10b_merch_at_change", "group": "unambiguous_core", "description": "Merchants affected if a fee ID is restricted to one account type", "total": 20, "official_hub_correct": 17, "official_hub_pct": 85.0, "local_math_correct": 20, "local_math_pct": 100.0},
+    {"id": "11_mcc_change_delta", "group": "unambiguous_core", "description": "Annual fee delta if merchant changed MCC before 2023", "total": 20, "official_hub_correct": 19, "official_hub_pct": 95.0, "local_math_correct": 19, "local_math_pct": 95.0},
+    {"id": "12a_steer_cs_month", "group": "unambiguous_core", "description": "Optimal card scheme steering & counterfactual cost (monthly)", "total": 20, "official_hub_correct": 20, "official_hub_pct": 100.0, "local_math_correct": 20, "local_math_pct": 100.0},
+    {"id": "12b_steer_cs_year", "group": "unambiguous_core", "description": "Optimal card scheme steering & counterfactual cost (full year)", "total": 10, "official_hub_correct": 10, "official_hub_pct": 100.0, "local_math_correct": 10, "local_math_pct": 100.0},
+    {"id": "13a_most_exp_mcc", "group": "semantic_ambiguity", "description": "Most expensive MCC in general (max vs. mean across rules)", "total": 10, "official_hub_correct": 0, "official_hub_pct": 0.0, "local_math_correct": 10, "local_math_pct": 100.0},
+    {"id": "13b_most_exp_aci", "group": "semantic_ambiguity", "description": "Most expensive ACI for credit tx on scheme (max vs. mean)", "total": 20, "official_hub_correct": 2, "official_hub_pct": 10.0, "local_math_correct": 19, "local_math_pct": 95.0},
+    {"id": "14_fraud_aci", "group": "semantic_ambiguity", "description": "Counterfactual fraudulent-tx ACI reassignment & associated cost", "total": 25, "official_hub_correct": 0, "official_hub_pct": 0.0, "local_math_correct": 21, "local_math_pct": 84.0}
+  ],
+  "totals": {
+    "unambiguous_core_total": 283,
+    "unambiguous_core_official_hub_correct": 279,
+    "unambiguous_core_official_hub_pct": 98.59,
+    "semantic_ambiguity_total": 95,
+    "semantic_ambiguity_official_hub_correct": 19,
+    "semantic_ambiguity_official_hub_pct": 20.0,
+    "hard_total": 378,
+    "hard_official_hub_correct": 298,
+    "hard_official_hub_pct": 78.84,
+    "hard_local_math_correct": 371,
+    "hard_local_math_pct": 98.15
+  }
+}
