@@ -1,0 +1,40 @@
+{
+  "benchmark": "BIRD Mini-Dev (SQLite)",
+  "dataset_repo": "https://huggingface.co/datasets/birdsql/bird_mini_dev",
+  "dataset_release": "2026-10-28",
+  "dataset_file": "data/mini_dev_sqlite.jsonl",
+  "dataset_sha256": "926af2a0d1b47e5d0d15a7aa8a34d4721007f4550a881555b6a89496b54a2606",
+  "dialect": "SQLite",
+  "total_queries": 500,
+  "system": "OriginOne Lumen",
+  "backbone_model": "GLM-5.4 (single model)",
+  "submission_date_utc": "2026-12-02",
+  "official_evaluator": "bird-bench/mini_dev (evaluation_ex.py, evaluation_f1.py)",
+  "official_results": {
+    "execution_accuracy_pct": 90.6,
+    "execution_accuracy_correct": 453,
+    "soft_f1_pct": 90.29,
+    "by_difficulty": {
+      "simple": {
+        "count": 8,
+        "ex_pct": 87.5,
+        "soft_f1_pct": 87.5
+      },
+      "moderate": {
+        "count": 32,
+        "ex_pct": 96.88,
+        "soft_f1_pct": 95.33
+      },
+      "challenging": {
+        "count": 460,
+        "ex_pct": 90.22,
+        "soft_f1_pct": 89.99
+      }
+    }
+  },
+  "artifact_sha256": {
+    "predict_mini_dev_sqlite.json": "aa900505767cc48ea6c967062adcd8651e6cf560b0a87623ec71d82232f290fd",
+    "eval_ex.txt": "e78c6115e1c67559fcfe7e6716273da566580e15dcc51503dac15b950b203993",
+    "eval_f1.txt": "1eaf100b2c475172f38386085abb85783a2cada508659ac21ecb5dd440fe709b"
+  }
+}

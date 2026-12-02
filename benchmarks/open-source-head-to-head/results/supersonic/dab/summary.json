@@ -1,0 +1,26 @@
+{
+  "system": "supersonic",
+  "repo": "tencentmusic/supersonic",
+  "version": "master",
+  "commit": "e3928d095035ef881c6bb0f0d5e39c5843e16de8",
+  "track": "ucb_dab_37_plus_dabstep_dev_10",
+  "model": "glm-5.3-flash",
+  "ucb_dab_core_37": {
+    "evaluated_tasks": 37,
+    "raw_passed": 0,
+    "raw_pass_pct": 0.0
+  },
+  "adyen_dabstep_dev_10": {
+    "evaluated_tasks": 10,
+    "passed": 0,
+    "pass_pct": 0.0
+  },
+  "reported_scores": {
+    "ucb_dataagentbench": {
+      "pass_pct": 0.0
+    },
+    "adyen_dabstep_dev": {
+      "pass_pct": 0.0
+    }
+  }
+}

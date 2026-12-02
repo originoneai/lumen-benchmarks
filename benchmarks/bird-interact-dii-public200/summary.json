@@ -1,0 +1,97 @@
+{
+  "benchmark": "BIRD-Interact (birdsql/dii-v1-muscle public-200)",
+  "dataset_source": "huggingface:birdsql/dii-v1-muscle",
+  "protocol": "dii-interact-v2 (2-phase: Phase 1 = 0.7, Phase 2 = 0.3)",
+  "system": "OriginOne Lumen",
+  "backbone_model": "gpt-6.1-sol",
+  "official_user_simulator": "gpt-6-luna (official prompts_v4)",
+  "evaluated_tasks": 21,
+  "metrics": {
+    "official_normalized_reward_pct": 83.33,
+    "total_reward": 17.5,
+    "phase1_pass_count": 19,
+    "phase1_pass_rate_pct": 90.48,
+    "phase2_pass_count": 14,
+    "phase2_pass_rate_pct": 66.67,
+    "full_completion_count": 14,
+    "full_completion_rate_pct": 66.67,
+    "replay_verified_count": 21
+  },
+  "breakdown_by_category": {
+    "Management": {
+      "n": 7,
+      "normalized_reward_pct": 85.71,
+      "phase1_pass_rate_pct": 85.71,
+      "phase2_pass_rate_pct": 85.71
+    },
+    "Query": {
+      "n": 14,
+      "normalized_reward_pct": 82.14,
+      "phase1_pass_rate_pct": 92.86,
+      "phase2_pass_rate_pct": 57.14
+    }
+  },
+  "breakdown_by_difficulty": {
+    "Simple": {
+      "n": 5,
+      "normalized_reward_pct": 94.0,
+      "phase1_pass_rate_pct": 100.0,
+      "phase2_pass_rate_pct": 80.0
+    },
+    "Moderate": {
+      "n": 7,
+      "normalized_reward_pct": 91.43,
+      "phase1_pass_rate_pct": 100.0,
+      "phase2_pass_rate_pct": 71.43
+    },
+    "Challenging": {
+      "n": 9,
+      "normalized_reward_pct": 71.11,
+      "phase1_pass_rate_pct": 77.78,
+      "phase2_pass_rate_pct": 55.56
+    }
+  },
+  "official_public200_leaderboard_reference": [
+    {
+      "rank": 1,
+      "model": "Claude Opus 5.5 (max)",
+      "bird_interact_score_pct": 80.0
+    },
+    {
+      "rank": 2,
+      "model": "GPT-6 Astra (max)",
+      "bird_interact_score_pct": 70.48
+    },
+    {
+      "rank": 3,
+      "model": "GPT-6.1 Sol (high)",
+      "bird_interact_score_pct": 67.62
+    },
+    {
+      "rank": 4,
+      "model": "DeepSeek V4.1 Flash (max)",
+      "bird_interact_score_pct": 57.62
+    },
+    {
+      "rank": 5,
+      "model": "GLM-5.3 (max)",
+      "bird_interact_score_pct": 48.1
+    },
+    {
+      "rank": 6,
+      "model": "GLM-5.3 Flash (max)",
+      "bird_interact_score_pct": 43.81
+    },
+    {
+      "rank": 7,
+      "model": "GPT-5.6 Sol (high)",
+      "bird_interact_score_pct": 43.33
+    },
+    {
+      "rank": 8,
+      "model": "Qwen 3.8 Max (max)",
+      "bird_interact_score_pct": 40.0
+    }
+  ],
+  "trace_verification_policy": "All 21 dii-interact-v2 replay_trace files are pre-committed by SHA-256 in TRACE_CHECKSUMS.sha256 and provided directly to official BIRD-Interact maintainers for independent replay verification."
+}

@@ -1,0 +1,16 @@
+{
+  "system": "OriginOne Lumen",
+  "track": "ucb_dab_37_plus_dabstep_dev_10",
+  "model": "glm-5.3-flash",
+  "ucb_dab_core_37": {
+    "hints_used": false,
+    "evaluated_tasks": 37,
+    "passed": 28,
+    "pass_pct": 75.68
+  },
+  "adyen_dabstep_dev_10": {
+    "evaluated_tasks": 10,
+    "passed": 6,
+    "pass_pct": 60.0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "benchmark": "BIRD-Interact (birdsql/dii-v1-muscle public-200)",
+  "dataset_repo": "https://huggingface.co/datasets/birdsql/dii-v1-muscle",
+  "protocol": "dii-interact-v2",
+  "dialect": "PostgreSQL 14",
+  "total_tasks": 21,
+  "databases_count": 12,
+  "system": "OriginOne Lumen",
+  "backbone_model": "gpt-6.1-sol",
+  "official_user_simulator": "gpt-6-luna",
+  "official_normalized_reward_pct": 83.33,
+  "total_reward": 17.5,
+  "phase1_pass_rate_pct": 90.48,
+  "phase2_pass_rate_pct": 66.67,
+  "replay_verified": "21/21",
+  "artifact_sha256": {
+    "summary.json": "fcbc7a985736640b7b738b54dd181351d265f14e6757483942ca75c69dd3ed3d",
+    "results.jsonl": "cc3d966602fe8e1c70423158c646a9f8e0939e59a16706fd3b507ab3ce180ec9",
+    "TRACE_CHECKSUMS.sha256": "acfbdb957cb6d5a35cb0d481cd05a5934143eddd8edbd14de777f75913b69a41"
+  }
+}

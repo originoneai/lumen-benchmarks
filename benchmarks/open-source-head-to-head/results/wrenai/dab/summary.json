@@ -1,0 +1,30 @@
+{
+  "system": "wrenai",
+  "repo": "Canner/WrenAI",
+  "version": "wrenai==0.18.0, wren-pydantic==0.3.1, wren-core-py==0.8.2",
+  "commit": "7ec42c34e26ae883d7a8dbed8423a936463b592d",
+  "track": "ucb_dab_37_plus_dabstep_dev_10",
+  "model": "glm-5.3-flash",
+  "ucb_dab_core_37": {
+    "evaluated_tasks": 37,
+    "raw_passed": 14,
+    "raw_pass_pct": 37.84
+  },
+  "adyen_dabstep_dev_10": {
+    "evaluated_tasks": 10,
+    "passed": 4,
+    "pass_pct": 40.0
+  },
+  "reported_scores": {
+    "ucb_dataagentbench": {
+      "strict_single_engine_pct": 0.0,
+      "multi_toolkit_diag_pct": 37.84,
+      "non_bson_diag_pct": 53.85
+    },
+    "adyen_dabstep_dev": {
+      "native_local_file_pct": 40.0,
+      "easy_pct": 66.67,
+      "hard_pct": 28.57
+    }
+  }
+}

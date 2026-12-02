@@ -1,0 +1,33 @@
+{
+  "benchmark": "Contoso Semantic Layer Benchmark (cubedevinc/semantic-layer-benchmark)",
+  "dataset_repo": "https://github.com/cube-js/semantic-layer-benchmark",
+  "dialect": "PostgreSQL",
+  "total_questions": 100,
+  "scored_valid_questions": 99,
+  "excluded_questions": [
+    "q33 (official upstream Cube ClickHouse reference endpoint timed out at 30s: TIMEOUT_EXCEEDED)"
+  ],
+  "system": "OriginOne Lumen",
+  "backbone_model": "DeepSeek-Flash (single model)",
+  "official_results": {
+    "sql_executable_count": 100,
+    "sql_executable_pct": 100.0,
+    "cube_strict_pass": 69,
+    "cube_strict_pct": 69.7,
+    "cube_analytical_pass": 90,
+    "cube_analytical_pct": 90.91
+  },
+  "official_cube_baselines": {
+    "gpt_5_4_sem": {
+      "strict_pct": 56.6,
+      "analytical_pct": 74.7
+    },
+    "opus_4_7_sem": {
+      "strict_pct": 59.6,
+      "analytical_pct": 78.8
+    }
+  },
+  "artifact_sha256": {
+    "results.jsonl": "7a9ef27e5452e06c9b19d458d860a4981621b833d61198810678c3c2c55b15b6"
+  }
+}

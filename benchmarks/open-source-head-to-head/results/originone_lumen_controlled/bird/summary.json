@@ -1,0 +1,8 @@
+{
+  "system": "OriginOne Lumen",
+  "track": "bird_dev_sqlite_100",
+  "model": "glm-5.3-flash",
+  "evaluated_tasks": 100,
+  "ex_correct": 64,
+  "ex_pct": 64.0
+}

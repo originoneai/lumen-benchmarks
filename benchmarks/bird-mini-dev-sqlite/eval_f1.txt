@@ -1,0 +1,8 @@
+start calculate Soft-F1
+                     simple               moderate             challenging          total               
+count                8                    32                   460                  500                 
+======================================    Soft-F1   =====================================
+Soft-F1              87.50                95.33                89.99                90.29               
+===========================================================================================
+Finished Soft-F1 evaluation for mini dev set
+

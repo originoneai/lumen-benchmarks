@@ -1,0 +1,21 @@
+{
+  "system": "jimuchatbi",
+  "repo": "jeecgboot/jimureport",
+  "version": "JimuReport v2.5.6.1 + jimuchatbi-spring-boot4-starter:1.2.0",
+  "commit": "003a97e6ec044bcb9de73668a0180e31a1096bca",
+  "track": "bird_dev_sqlite_100",
+  "model": "glm-5.3-flash",
+  "files": {
+    "results.jsonl": {
+      "evaluated_tasks": 100,
+      "ex_correct": 30,
+      "ex_pct": 30.0,
+      "sql_executable_count": 100,
+      "sql_executable_pct": 100.0
+    }
+  },
+  "reported_scores": {
+    "native_ex_pct": 30.0,
+    "exec_pct": 100.0
+  }
+}

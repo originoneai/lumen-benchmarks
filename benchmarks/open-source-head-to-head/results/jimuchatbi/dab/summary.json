@@ -1,0 +1,28 @@
+{
+  "system": "jimuchatbi",
+  "repo": "jeecgboot/jimureport",
+  "version": "JimuReport v2.5.6.1 + jimuchatbi-spring-boot4-starter:1.2.0",
+  "commit": "003a97e6ec044bcb9de73668a0180e31a1096bca",
+  "track": "ucb_dab_37_plus_dabstep_dev_10",
+  "model": "glm-5.3-flash",
+  "ucb_dab_core_37": {
+    "evaluated_tasks": 37,
+    "raw_passed": 3,
+    "raw_pass_pct": 8.11
+  },
+  "adyen_dabstep_dev_10": {
+    "evaluated_tasks": 10,
+    "passed": 0,
+    "pass_pct": 0.0
+  },
+  "reported_scores": {
+    "ucb_dataagentbench": {
+      "audited_sql_backed_pct": 5.41,
+      "raw_grader_pct": 8.11,
+      "false_positives": 1
+    },
+    "adyen_dabstep_dev": {
+      "pass_pct": 0.0
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "system": "dbgpt",
+  "repo": "eosphoros-ai/DB-GPT",
+  "version": "v0.8.3",
+  "commit": "547882b84b15b32b2894f1bccc6bfb535b7b70c3",
+  "track": "bird_dev_sqlite_100",
+  "model": "glm-5.3-flash",
+  "files": {
+    "results.jsonl": {
+      "evaluated_tasks": 100,
+      "ex_correct": 60,
+      "ex_pct": 60.0,
+      "sql_executable_count": 97,
+      "sql_executable_pct": 97.0
+    }
+  },
+  "reported_scores": {
+    "native_ex_pct": 60.0,
+    "exec_pct": 97.0
+  }
+}

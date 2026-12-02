@@ -1,0 +1,26 @@
+{
+  "track": "bird_interact_pg14",
+  "slice": "21/21 (dii-v1-muscle)",
+  "same_backbone_glm53flash": {
+    "system": "OriginOne Lumen",
+    "model": "glm-5.3-flash",
+    "simulator_model": "glm-5.3-flash",
+    "evaluated_tasks": 21,
+    "total_reward": 17.8,
+    "normalized_reward_pct": 84.76,
+    "phase1_pass_rate_pct": 90.48,
+    "phase2_pass_rate_pct": 71.43,
+    "replay_verified": "21/21",
+    "results_file": "results_glm53flash.jsonl"
+  },
+  "official_leaderboard_gpt61sol": {
+    "system": "OriginOne Lumen",
+    "model": "gpt-6.1-sol",
+    "simulator_model": "gpt-6-luna (official)",
+    "evaluated_tasks": 21,
+    "total_reward": 17.5,
+    "normalized_reward_pct": 83.33,
+    "replay_verified": "21/21",
+    "canonical_archive": "../../../bird-interact-dii-public200/"
+  }
+}

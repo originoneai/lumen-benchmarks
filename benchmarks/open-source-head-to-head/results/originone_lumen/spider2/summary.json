@@ -1,0 +1,10 @@
+{
+  "track": "spider2_lite_sqlite",
+  "slice": "80/135 exact stratified IDs (0 diffs vs official evaluate.py)",
+  "system": "OriginOne Lumen",
+  "model": "glm-5.4",
+  "evaluated_tasks": 80,
+  "official_ex_correct": 48,
+  "official_ex_pct": 60.0,
+  "results_file": "results_80_glm54.jsonl"
+}

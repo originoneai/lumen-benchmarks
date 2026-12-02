@@ -1,0 +1,15 @@
+{
+  "system": "dbgpt",
+  "repo": "eosphoros-ai/DB-GPT",
+  "version": "v0.8.3",
+  "commit": "547882b84b15b32b2894f1bccc6bfb535b7b70c3",
+  "track": "bird_interact_pg14_21",
+  "model": "glm-5.3-flash",
+  "simulator_model": "glm-5.3-flash",
+  "evaluated_tasks": 21,
+  "total_reward": 7.8,
+  "normalized_reward_pct": 37.14,
+  "phase1_pass_count": 9,
+  "phase2_pass_count": 5,
+  "replay_verified": "21/21"
+}

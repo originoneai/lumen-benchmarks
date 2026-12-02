@@ -1,0 +1,15 @@
+{
+  "system": "supersonic",
+  "repo": "tencentmusic/supersonic",
+  "version": "master",
+  "commit": "e3928d095035ef881c6bb0f0d5e39c5843e16de8",
+  "track": "bird_interact_pg14_21",
+  "model": "glm-5.3-flash",
+  "simulator_model": "glm-5.3-flash",
+  "evaluated_tasks": 21,
+  "total_reward": 0.0,
+  "normalized_reward_pct": 0.0,
+  "phase1_pass_count": 0,
+  "phase2_pass_count": 0,
+  "replay_verified": "21/21"
+}

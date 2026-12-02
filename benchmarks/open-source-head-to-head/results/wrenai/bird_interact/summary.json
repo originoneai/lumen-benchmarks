@@ -1,0 +1,15 @@
+{
+  "system": "wrenai",
+  "repo": "Canner/WrenAI",
+  "version": "wrenai==0.18.0, wren-pydantic==0.3.1, wren-core-py==0.8.2",
+  "commit": "7ec42c34e26ae883d7a8dbed8423a936463b592d",
+  "track": "bird_interact_pg14_21",
+  "model": "glm-5.3-flash",
+  "simulator_model": "glm-5.3-flash",
+  "evaluated_tasks": 21,
+  "total_reward": 8.4,
+  "normalized_reward_pct": 40.0,
+  "phase1_pass_count": 9,
+  "phase2_pass_count": 7,
+  "replay_verified": "21/21"
+}

@@ -1,0 +1,19 @@
+{
+  "ucb_dataagentbench_core_37": {
+    "system": "OriginOne Lumen",
+    "model": "glm-5.4",
+    "hints_used": true,
+    "evaluated_tasks": 37,
+    "passed": 31,
+    "pass_pct": 83.78,
+    "results_file": "ucb_dab_37_glm54.jsonl"
+  },
+  "adyen_dabstep_dev_10": {
+    "system": "OriginOne Lumen",
+    "model": "glm-5.4",
+    "evaluated_tasks": 10,
+    "passed": 7,
+    "pass_pct": 70.0,
+    "results_file": "dabstep_dev_10_glm54.jsonl"
+  }
+}

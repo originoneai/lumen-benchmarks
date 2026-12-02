@@ -1,0 +1,10 @@
+{
+  "track": "bird_mini_dev_sqlite",
+  "system": "OriginOne Lumen",
+  "model": "glm-5.4",
+  "evaluated_tasks": 500,
+  "official_ex_correct": 453,
+  "official_ex_pct": 90.6,
+  "official_soft_f1_pct": 90.29,
+  "canonical_archive": "../../../bird-mini-dev-sqlite/"
+}

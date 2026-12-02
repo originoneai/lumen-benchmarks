@@ -1,0 +1,30 @@
+{
+  "system": "wrenai",
+  "repo": "Canner/WrenAI",
+  "version": "wrenai==0.18.0, wren-pydantic==0.3.1, wren-core-py==0.8.2",
+  "commit": "7ec42c34e26ae883d7a8dbed8423a936463b592d",
+  "track": "spider2_lite_sqlite_80",
+  "model": "glm-5.3-flash",
+  "files": {
+    "results.jsonl": {
+      "evaluated_tasks": 80,
+      "ex_correct": 32,
+      "ex_pct": 40.0,
+      "sql_executable_count": 63,
+      "sql_executable_pct": 78.75
+    },
+    "duckdb_mirror_results.jsonl": {
+      "evaluated_tasks": 80,
+      "ex_correct": 41,
+      "ex_pct": 51.25,
+      "sql_executable_count": 76,
+      "sql_executable_pct": 95.0
+    }
+  },
+  "reported_scores": {
+    "native_ex_pct": 0.0,
+    "duckdb_mirror_ex_pct": 51.25,
+    "sqlite_transpiled_ex_pct": 40.0,
+    "exec_pct": 95.0
+  }
+}

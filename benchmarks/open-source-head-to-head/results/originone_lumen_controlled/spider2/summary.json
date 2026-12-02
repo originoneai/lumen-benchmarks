@@ -1,0 +1,8 @@
+{
+  "system": "OriginOne Lumen",
+  "track": "spider2_lite_sqlite_80",
+  "model": "glm-5.3-flash",
+  "evaluated_tasks": 80,
+  "ex_correct": 43,
+  "ex_pct": 53.75
+}

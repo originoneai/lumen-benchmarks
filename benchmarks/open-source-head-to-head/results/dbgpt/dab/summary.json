@@ -1,0 +1,30 @@
+{
+  "system": "dbgpt",
+  "repo": "eosphoros-ai/DB-GPT",
+  "version": "v0.8.3",
+  "commit": "547882b84b15b32b2894f1bccc6bfb535b7b70c3",
+  "track": "ucb_dab_37_plus_dabstep_dev_10",
+  "model": "glm-5.3-flash",
+  "ucb_dab_core_37": {
+    "evaluated_tasks": 37,
+    "raw_passed": 16,
+    "raw_pass_pct": 43.24
+  },
+  "adyen_dabstep_dev_10": {
+    "evaluated_tasks": 10,
+    "passed": 4,
+    "pass_pct": 40.0
+  },
+  "reported_scores": {
+    "ucb_dataagentbench": {
+      "pass_pct": 43.24,
+      "non_bson_pct": 53.85,
+      "bson_pct": 18.18
+    },
+    "adyen_dabstep_dev": {
+      "pass_pct": 40.0,
+      "easy_pct": 33.33,
+      "hard_pct": 42.86
+    }
+  }
+}

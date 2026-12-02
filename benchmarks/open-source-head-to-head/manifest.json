@@ -1,0 +1,245 @@
+{
+  "campaign": "competitor-4way-glm53flash-2026-11",
+  "date_utc": "2026-11-26",
+  "llm": {
+    "model": "glm-5.3-flash"
+  },
+  "benchmarks": {
+    "bird_mini_dev_sqlite": {
+      "n": 100,
+      "population": 500,
+      "seed": 42,
+      "metric": "Official EX",
+      "note": "Stratified 100-query SQLite slice across all 11 BIRD databases (2024 BIRD Dev/Mini-Dev SQLite schema)"
+    },
+    "spider2_lite_sqlite": {
+      "n": 80,
+      "population": 135,
+      "full_lite": 547,
+      "seed": 42,
+      "metric": "Official EX"
+    },
+    "ucb_dataagentbench_core": {
+      "n": 37,
+      "population": 54,
+      "hints": false,
+      "metric": "Official validate.py Pass@1"
+    },
+    "adyen_dabstep_dev": {
+      "n": 10,
+      "population": 10,
+      "metric": "Official question_scorer"
+    },
+    "bird_interact_pg14": {
+      "n": 21,
+      "population": 21,
+      "metric": "Official Normalized Reward (replay_trace verified)"
+    }
+  },
+  "total_competitor_tasks": 992,
+  "independent_audit_discrepancies": 0,
+  "reference_baseline": {
+    "originone_lumen_controlled_glm53flash": {
+      "bird_mini_dev": 64.0,
+      "spider2_lite_sqlite": 53.75,
+      "ucb_dataagentbench": 75.68,
+      "adyen_dabstep_dev": 60.0,
+      "bird_interact_pg14": 76.67,
+      "macro_avg_5_tracks": 66.02,
+      "artifact_dir": "results/originone_lumen_controlled/"
+    }
+  },
+  "latest_formal_reference": {
+    "description": "Latest single-model OriginOne Lumen official evaluation runs extracted on the exact same task IDs (100% 1:1 question-text verified on BIRD-Interact 21/21, UCB DAB 37/37, DABstep dev 10/10, and Spider 2.0-Lite 80/80; full official 500-query split on BIRD Mini-Dev SQLite across the same 11 databases).",
+    "tracks": {
+      "bird_interact_pg14": {
+        "same_backbone_glm53flash": {
+          "system": "OriginOne Lumen",
+          "model": "glm-5.3-flash",
+          "exact_slice": "21/21",
+          "total_reward": 17.8,
+          "norm_reward_pct": 84.76,
+          "replay_verified": "21/21",
+          "artifact": "results/originone_lumen/bird_interact/results_glm53flash.jsonl"
+        },
+        "official_leaderboard_gpt61sol": {
+          "system": "OriginOne Lumen",
+          "model": "gpt-6.1-sol",
+          "exact_slice": "21/21",
+          "total_reward": 17.5,
+          "norm_reward_pct": 83.33,
+          "replay_verified": "21/21",
+          "canonical_archive": "../bird-interact-dii-public200/"
+        }
+      },
+      "ucb_dataagentbench": {
+        "system": "OriginOne Lumen",
+        "model": "glm-5.4",
+        "protocol_note": "Official DAB-54 Trial-0 Pass@1 (Hints=Yes) evaluated on the exact 37-task core multi-DB subset",
+        "exact_slice": "37/37",
+        "passed": 31,
+        "pass_pct": 83.78,
+        "artifact": "results/originone_lumen/dab/ucb_dab_37_glm54.jsonl"
+      },
+      "adyen_dabstep_dev": {
+        "system": "OriginOne Lumen",
+        "model": "glm-5.4",
+        "exact_slice": "10/10",
+        "passed": 7,
+        "pass_pct": 70.0,
+        "artifact": "results/originone_lumen/dab/dabstep_dev_10_glm54.jsonl"
+      },
+      "spider2_lite_sqlite": {
+        "system": "OriginOne Lumen",
+        "model": "glm-5.4",
+        "exact_slice": "80/80",
+        "passed": 48,
+        "ex_pct": 60.0,
+        "artifact": "results/originone_lumen/spider2/results_80_glm54.jsonl"
+      },
+      "bird_mini_dev_sqlite": {
+        "system": "OriginOne Lumen",
+        "model": "glm-5.4",
+        "evaluated_tasks": 500,
+        "passed": 453,
+        "official_ex_pct": 90.6,
+        "official_soft_f1_pct": 90.29,
+        "canonical_archive": "../bird-mini-dev-sqlite/"
+      }
+    },
+    "note": "Per-track official single-model references with exact backbone, split, simulator, and Hints disclosure; intentionally NOT aggregated into a blended macro average because tracks differ in backbone model, dataset release, or Hints protocol."
+  },
+  "competitors": {
+    "dbgpt": {
+      "repo": "eosphoros-ai/DB-GPT",
+      "version": "v0.8.3",
+      "commit": "547882b84b15b32b2894f1bccc6bfb535b7b70c3",
+      "scores": {
+        "bird_mini_dev": {
+          "native_ex_pct": 60.0,
+          "exec_pct": 97.0
+        },
+        "spider2_lite_sqlite": {
+          "native_ex_pct": 32.5,
+          "exec_pct": 76.25
+        },
+        "ucb_dataagentbench": {
+          "pass_pct": 43.24,
+          "non_bson_pct": 53.85,
+          "bson_pct": 18.18
+        },
+        "adyen_dabstep_dev": {
+          "pass_pct": 40.0,
+          "easy_pct": 33.33,
+          "hard_pct": 42.86
+        },
+        "bird_interact_pg14": {
+          "norm_reward_pct": 37.14,
+          "query_pct": 41.43,
+          "management_pct": 28.57,
+          "replay_verified": "21/21"
+        },
+        "macro_avg_native": 42.58
+      }
+    },
+    "wrenai": {
+      "repo": "Canner/WrenAI",
+      "version": "wrenai==0.18.0, wren-pydantic==0.3.1, wren-core-py==0.8.2",
+      "commit": "7ec42c34e26ae883d7a8dbed8423a936463b592d",
+      "scores": {
+        "bird_mini_dev": {
+          "native_ex_pct": 0.0,
+          "duckdb_mirror_ex_pct": 52.0,
+          "duckdb_mirror_exec_pct": 99.0,
+          "sqlite_transpiled_ex_pct": 52.0,
+          "sqlite_transpiled_exec_pct": 98.0
+        },
+        "spider2_lite_sqlite": {
+          "native_ex_pct": 0.0,
+          "duckdb_mirror_ex_pct": 51.25,
+          "duckdb_mirror_exec_pct": 95.0,
+          "sqlite_transpiled_ex_pct": 40.0,
+          "sqlite_transpiled_exec_pct": 78.75
+        },
+        "ucb_dataagentbench": {
+          "strict_single_engine_pct": 0.0,
+          "multi_toolkit_diag_pct": 37.84,
+          "non_bson_diag_pct": 53.85
+        },
+        "adyen_dabstep_dev": {
+          "native_local_file_pct": 40.0,
+          "easy_pct": 66.67,
+          "hard_pct": 28.57
+        },
+        "bird_interact_pg14": {
+          "norm_reward_pct": 40.0,
+          "query_pct": 60.0,
+          "management_pct": 0.0,
+          "replay_verified": "21/21"
+        },
+        "macro_avg_native": 16.0,
+        "macro_avg_with_diagnostics": 44.22
+      }
+    },
+    "jimuchatbi": {
+      "repo": "jeecgboot/jimureport",
+      "version": "JimuReport v2.5.6.1 + jimuchatbi-spring-boot4-starter:1.2.0",
+      "commit": "003a97e6ec044bcb9de73668a0180e31a1096bca",
+      "scores": {
+        "bird_mini_dev": {
+          "native_ex_pct": 30.0,
+          "exec_pct": 100.0
+        },
+        "spider2_lite_sqlite": {
+          "native_ex_pct": 43.75,
+          "exec_pct": 95.0
+        },
+        "ucb_dataagentbench": {
+          "audited_sql_backed_pct": 5.41,
+          "raw_grader_pct": 8.11,
+          "false_positives": 1,
+          "audit_rule": "Refusal-only false-positive filter applied uniformly across all 5 systems; only crmarenapro/query1 on JimuChatBI was an explicit refusal wrongly scored true by the upstream LLM grader."
+        },
+        "adyen_dabstep_dev": {
+          "pass_pct": 0.0
+        },
+        "bird_interact_pg14": {
+          "norm_reward_pct": 0.0,
+          "replay_verified": "21/21"
+        },
+        "macro_avg_native_audited": 15.83,
+        "macro_avg_native_raw": 16.37
+      }
+    },
+    "supersonic": {
+      "repo": "tencentmusic/supersonic",
+      "version": "master",
+      "commit": "e3928d095035ef881c6bb0f0d5e39c5843e16de8",
+      "scores": {
+        "bird_mini_dev": {
+          "native_ex_pct": 0.0,
+          "pg17_mirror_ex_pct": 3.0,
+          "exec_pct": 4.0
+        },
+        "spider2_lite_sqlite": {
+          "native_ex_pct": 0.0,
+          "pg17_mirror_ex_pct": 1.25,
+          "exec_pct": 5.0
+        },
+        "ucb_dataagentbench": {
+          "pass_pct": 0.0
+        },
+        "adyen_dabstep_dev": {
+          "pass_pct": 0.0
+        },
+        "bird_interact_pg14": {
+          "norm_reward_pct": 0.0,
+          "replay_verified": "21/21"
+        },
+        "macro_avg_native": 0.0,
+        "macro_avg_with_diagnostics": 0.85
+      }
+    }
+  },
+  "environment": "Standard Linux x86_64 evaluation environment (PostgreSQL 14 / 17, SQLite 3, DuckDB)"
+}

@@ -1,0 +1,29 @@
+{
+  "system": "supersonic",
+  "repo": "tencentmusic/supersonic",
+  "version": "master",
+  "commit": "e3928d095035ef881c6bb0f0d5e39c5843e16de8",
+  "track": "bird_dev_sqlite_100",
+  "model": "glm-5.3-flash",
+  "files": {
+    "native_sqlite_results.jsonl": {
+      "evaluated_tasks": 100,
+      "ex_correct": 0,
+      "ex_pct": 0.0,
+      "sql_executable_count": 0,
+      "sql_executable_pct": 0.0
+    },
+    "pg_mirror_results.jsonl": {
+      "evaluated_tasks": 100,
+      "ex_correct": 3,
+      "ex_pct": 3.0,
+      "sql_executable_count": 4,
+      "sql_executable_pct": 4.0
+    }
+  },
+  "reported_scores": {
+    "native_ex_pct": 0.0,
+    "pg17_mirror_ex_pct": 3.0,
+    "exec_pct": 4.0
+  }
+}
